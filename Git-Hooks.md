@@ -2,7 +2,7 @@
 
 Runs ESLint against changed `\.jsx?$\` files and only allows the commit if no lint errors found.
 
-`pre-commit`:
+`./git/hooks/pre-commit`:
 
 ```bash
 #!/bin/bash
