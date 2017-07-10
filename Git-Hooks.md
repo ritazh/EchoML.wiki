@@ -1,6 +1,6 @@
 # Pre-Commit
 
-Runs ESLint against changed `\.jsx?$\` files and allow allows the commit if no lint errors found.
+Runs ESLint against changed `\.jsx?$\` files and only allows the commit if no lint errors found.
 
 `pre-commit`:
 
