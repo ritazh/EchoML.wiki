@@ -15,7 +15,7 @@ fi
 
 failed=0
 for file in ${files}; do
-  git show :$file | ./node_modules/eslint/bin/eslint.js $file
+  git show :$file | ./node_modules/prettier/bin/prettier.js $file && ./node_modules/eslint/bin/eslint.js $file
   if [[ $? != 0 ]] ; then
     failed=1
   fi
